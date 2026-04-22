@@ -60,20 +60,20 @@ p {
   transition:
     transform 0.3s ease-in-out,
     box-shadow 0.3s ease-in-out;
-  box-shadow: 0 25px 25px 0 hsl(var(--clr-black), 0.04777);
+  box-shadow: 0 25px 25px 0 hsl(var(--clr-black) / 0.04777);
   border-radius: 2rem;
   background-color: hsl(var(--clr-white));
   padding: var(--spacing-200) var(--spacing-200) var(--spacing-500)
     var(--spacing-200);
   width: 100%;
-  max-width: 320px;
+  max-width: 32rem;
   text-align: center;
 }
 
 .qr-code:hover {
   transform: scale(1.03);
   cursor: pointer;
-  box-shadow: 0 10px 10px 0 hsl(var(--clr-black), 0.04777);
+  box-shadow: 0 10px 10px 0 hsl(var(--clr-black) / 0.04777);
 }
 
 .qr-code__image {
@@ -111,8 +111,16 @@ p {
 
 /* MEDIA QUERIES */
 
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 76.8rem) {
   .attribution {
     display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* stop most animations/transitions for users who asked for reduced motion */
+  * {
+    transition: none !important; /* remove transitions */
+    animation: none !important; /* remove animations */
   }
 }
