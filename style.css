@@ -1,3 +1,5 @@
+/* VARIABLES */
+
 :root {
   --clr-white: 0, 0%, 100%;
   --clr-black: 0, 0%, 0%;
@@ -17,6 +19,8 @@
   --spacing-300: 2.4rem;
   --spacing-200: 1.6rem;
 }
+
+/* GENERAL */
 
 * {
   box-sizing: border-box;
@@ -45,6 +49,8 @@ p {
   line-height: var(--text-preset-2-height);
   letter-spacing: var(--text-preset-2-ls);
 }
+
+/* QR CODE */
 
 .qr-code {
   display: flex;
@@ -87,6 +93,8 @@ p {
   line-height: var(--text-preset-1-height);
 }
 
+/* ATTRIBUTION */
+
 .attribution {
   position: absolute;
   bottom: 0;
@@ -100,6 +108,8 @@ p {
   color: hsl(var(--clr-slate-900));
   font-weight: 700;
 }
+
+/* MEDIA QUERIES */
 
 @media only screen and (max-width: 768px) {
   .attribution {
