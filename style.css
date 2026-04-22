@@ -1,0 +1,108 @@
+:root {
+  --clr-white: 0, 0%, 100%;
+  --clr-black: 0, 0%, 0%;
+
+  --clr-slate-300: 212, 45%, 89%;
+  --clr-slate-500: 216, 15%, 48%;
+  --clr-slate-900: 218, 44%, 22%;
+
+  --text-preset-1-size: 2.2rem;
+  --text-preset-1-height: 1.2;
+
+  --text-preset-2-size: 1.5rem;
+  --text-preset-2-height: 1.4;
+  --text-preset-2-ls: 0.02rem;
+
+  --spacing-500: 4rem;
+  --spacing-300: 2.4rem;
+  --spacing-200: 1.6rem;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(var(--clr-slate-300));
+  padding: calc(var(--spacing-500)) var(--spacing-200);
+  min-height: 100vh;
+  color: hsl(var(--clr-slate-500));
+  font-family: "Outfit", sans-serif;
+}
+
+p {
+  font-size: var(--text-preset-2-size);
+  line-height: var(--text-preset-2-height);
+  letter-spacing: var(--text-preset-2-ls);
+}
+
+.qr-code {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-300);
+  transform: scale(1);
+  transition:
+    transform 0.3s ease-in-out,
+    box-shadow 0.3s ease-in-out;
+  box-shadow: 0 25px 25px 0 hsl(var(--clr-black), 0.04777);
+  border-radius: 2rem;
+  background-color: hsl(var(--clr-white));
+  padding: var(--spacing-200) var(--spacing-200) var(--spacing-500)
+    var(--spacing-200);
+  width: 100%;
+  max-width: 320px;
+  text-align: center;
+}
+
+.qr-code:hover {
+  transform: scale(1.03);
+  cursor: pointer;
+  box-shadow: 0 10px 10px 0 hsl(var(--clr-black), 0.04777);
+}
+
+.qr-code__image {
+  border-radius: 1rem;
+  max-width: 100%;
+}
+
+.qr-code__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-200);
+}
+
+.qr-code__title {
+  color: hsl(var(--clr-slate-900));
+  font-size: var(--text-preset-1-size);
+  line-height: var(--text-preset-1-height);
+}
+
+.attribution {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  border-top-right-radius: 1rem;
+  background-color: hsl(var(--clr-white));
+  padding: 1rem;
+}
+
+.attribution__link {
+  color: hsl(var(--clr-slate-900));
+  font-weight: 700;
+}
+
+@media only screen and (max-width: 768px) {
+  .attribution {
+    display: none;
+  }
+}
